@@ -2,69 +2,134 @@
 
 ## 개요
 
-CRA와 같은 프레임워크 툴을 사용하여 프론트엔드 개발 환경을 구축하는 것보다 React 기반의 프레임워크를 직접 만들어 개발 환경을 구축하자는 의견 제시
+CRA와 같은 프레임워크 툴을 사용하여 프론트엔드 개발 환경을 구축하는 것보다 React 기반의 프레임워크를 직접 만들어 개발 환경을 구축하자는 의견이 나옴
 
-### 필요성과 이유
+## 필요성과 이유
 
-1. 25.2.14일 React에서 공식적으로 Create React App(CRA)를 지원 중단한다고 밝힘
-   (출처: https://okky.kr/articles/1527414, React 공식 문서 : https://react.dev/blog/2025/02/14/sunsetting-create-react-app)
+1. **CRA 지원 종료**
+   - 2025.02.14일 React에서 공식적으로 CRA 지원 중단
+   - 출처: [React 공식 블로그](https://react.dev/blog/2025/02/14/sunsetting-create-react-app)
 
-   - 지원 중단 글 요약
+   요약:
+   - CRA는 고성능 프로덕션 제작이 어렵다
+   - 프론트엔드 최적화를 위한 기능 부족
+   - 내부 유지보수자 부재
 
-   1. CRA를 가지고 고성능 프로덕션 제작이 어렵다.
-   2. 프론트 엔드 최적화 기술을 위한 기능을 기본적으로 제공하지 않는다.
-   3. 내부적으로 활성 유지 보수자가 없다.
+2. **불필요한 의존성 회피**
+   - CRA는 불필요한 패키지를 포함함
+   - 프로젝트 성능 저하 및 불필요한 코드 존재 가능성
 
-2. Next.js, React-Router, Expo 등 다른 프레임워크 팀에서 만든 패키지를 사용하는 경우도 있으나 해당 프레임워크를 필요로 하지 않을 수 있다.
+3. **프레임워크 이해도 향상**
+   - 빌드 도구 및 최적화 기술에 대한 이해도 향상
 
-   - 사용을 한다면 vite에서 제공하는 패키지 또는 React-Router 팀에서 관리하는 패키지 정도 사용 가능
+4. **자유로운 설계**
+   - 필요한 패키지만 선택하여 프로젝트에 적용 가능
 
-3. CRA를 사용하여 프로젝트 생성 시 필요하지 않은 패키지도 포함되어 의도하지 않은 프로젝트 성능 저하를 발생시킬 수 있다.
+5. **지속 가능한 보일러플레이트**
+   - 팀의 표준 환경으로 활용 가능
 
-   - 컴파일, 번들링 등 프론트엔드 최적화 문제와 연관
+## 단점
 
-4. 컴파일, 번들링, 트랜스파일, js 모듈에 대한 이해 등 프론트엔드의 개발 환경에 대한 전반적인 지식 습득
+1. 번들러, 트랜스파일러, Lint 도구 등 여러 개념 학습 필요
+2. 빌드 도구의 config 작성 및 디버깅 시간 소요
+3. 복잡한 플러그인 및 환경 구분 설정 필요
+4. 예기치 못한 에러 발생 가능성
+5. 환경 구축에 시간 자원이 많이 소요됨
 
-5. 개발 환경을 구축 후 해당 개발 환경을 지속적으로 사용 가능하다. (boiler-plate)
+---
 
-6. 사용하고 싶은 패키지를 자유롭게 선택하여 프로젝트 환경에 포함할 수 있다.
+## 필요 학습
 
-### 단점
+- 컴파일, 트랜스파일 등 빌드 과정 학습 (1 ~ 2일 예상)
+- 선택된 빌드 툴 공식 문서 학습 및 팀 내 공유 (2 ~ 3일)
+- 기타 툴의 configuration 또는 JS 모듈 시스템 학습 (2일 이상)
 
-1. Webpack, vite, rollup, parcel 등 js, react 빌드 툴에 대한 이해가 필요하다.
+---
 
-2. 빌드 툴 포함 lint, babel 등 다른 툴에 대한 configuration 학습 시간이 필요하다. (툴의 공식 문서 활용 또는 명확한 레퍼런스 조사)
+## 직접 개발 환경 구성 시 고려 요소
 
-3. 프로젝트 관리 (배포 환경, 개발 환경 구분 등) 또는 자원 관리에 대해 다수의 plugin 설치가 필요할 수 있다.
+| 항목 | 역할 | 추천 도구 |
+|------|------|-----------|
+| 번들러 | JS 모듈 번들링 | Vite, Rollup, Webpack |
+| 트랜스파일러 | 최신 JS → 호환성 있는 코드 | Babel, SWC |
+| 타입 시스템 | 정적 타입 검사 | TypeScript |
+| 라우팅 | SPA 라우팅 기능 | React Router |
+| Linter | 코드 스타일 통일 | ESLint + Prettier |
+| 테스트 | 테스트 프레임워크 | Vitest, Jest |
+| 환경 구분 | dev/prod 설정 분리 | dotenv |
+| HMR | 실시간 반영 | Vite 내장, Webpack plugin |
 
-4. 3의 이유로 개발 작업 시 예상하지 못한 문제에 직면할 수 있다.
+---
 
-5. 위의 이유로 프로젝트 개발 환경 구축에 많은 시간 자원이 필요할 수 있다.
+## Rollup 기반 개발 환경 구축 요약
 
-### 필요 학습
+> 참고: https://github.com/fstwon/ts_react_boiler_plate
 
-- 컴파일, 트랜스파일 등 빌드 과정 학습 (예상 기간: 1 ~ 2일)
-- 빌드 툴이 정해지면 해당 빌드 툴의 공식 문서 우선 학습 후 레퍼런스 조사 (조사 내용은 밋업 시 팀원 간 공유, 예상 기간: 2 ~ 3일)
-- 이 외 다른 툴의 configuration 기능 학습 또는 js의 모듈에 대한 학습 (예상 기간: 2일, 필요한 툴의 수 또는 설계에 따라 상이함)
+### 1. 프로젝트 초기화
 
-### 개발 환경 구축 과정 요약 (Rollup 기준)
+```bash
+npm init -y
+npm install react react-dom
+```
+### 2. 개발 의존성 설치
+```bash
+npm install -D rollup @rollup/plugin-node-resolve @rollup/plugin-commonjs @rollup/plugin-babel rollup-plugin-terser
+npm install -D @babel/core @babel/preset-env @babel/preset-react
+npm install -D eslint
+```
+### 3. Babel 설정 (babel.config.js)
+```js
+module.exports = {
+  presets: ['@babel/preset-env', '@babel/preset-react'],
+};
+```
 
-개인적으로 작업했던 boiler-plate는 CRA로 생성한 프로젝트와 최대한 동일한 환경을 맞추기 위해 작업했던 내용이라 불필요한 내용이 추가되었을 수도 있습니다. 또한 config 파일 내 내용은 최소한으로만 동작할 수 있도록 설정하였습니다.
+### 4. Rollup 설정 (rollup.config.js)
+```js
+import resolve from '@rollup/plugin-node-resolve';
+import commonjs from '@rollup/plugin-commonjs';
+import babel from '@rollup/plugin-babel';
 
-    - https://github.com/fstwon/ts_react_boiler_plate
+export default {
+  input: 'src/index.jsx',
+  output: {
+    file: 'dist/bundle.js',
+    format: 'iife',
+    sourcemap: true,
+  },
+  plugins: [resolve(), commonjs(), babel({ babelHelpers: 'bundled' })],
+};
+```
 
-1. npm 또는 yarn init 으로 node package 프로젝트 초기 세팅
+### 5. ESLint 설정 (.eslintrc.js)
+```js
+module.exports = {
+  parser: '@babel/eslint-parser',
+  env: {
+    browser: true,
+    es2021: true,
+  },
+  extends: ['eslint:recommended', 'plugin:react/recommended'],
+  parserOptions: {
+    ecmaFeatures: {
+      jsx: true,
+    },
+    requireConfigFile: false,
+  },
+  plugins: ['react'],
+  rules: {},
+};
+```
+## 📚 학습 자료 및 참고 링크
 
-2. react 설치
+| 주제 | 링크 |
+|------|------|
+| MDN 컴파일 개념 | [https://developer.mozilla.org/ko/](https://developer.mozilla.org/ko/) |
+| Rollup 공식 문서 | [https://rollupjs.org](https://rollupjs.org) |
+| Babel 공식 문서 | [https://babeljs.io/docs/en/configuration](https://babeljs.io/docs/en/configuration) |
+| ESLint 공식 문서 | [https://eslint.org](https://eslint.org) |
+| React 보일러플레이트 예시 | [https://github.com/fstwon/ts_react_boiler_plate](https://github.com/fstwon/ts_react_boiler_plate) |
 
-3. rollup 설치
-
-4. package.json 내 scripts 설정
-
-5. rollup configuration 파일 생성 (rollup.config.js) 설정
-
-6. babel configuration 파일 생성 (babel.config.js) 설정
-
-7. eslint configuration 파일 생성 (eslint.config.js) 설정
-
-8. 그 외 작업 환경에 필요한 plugin 설치
+## 추가 제안
+- Vite 기반 보일러플레이트도 병행하여 고려해볼 수 있음
+- 향후 팀 내 boilerplate 저장소 관리 및 CI/CD 환경까지 구성하면 이상적
