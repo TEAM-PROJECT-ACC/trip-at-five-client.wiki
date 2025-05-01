@@ -61,10 +61,10 @@
                 </li>
             </ul>
     </li>
-    <!-- 10번 테이블 설계서_V2 -->
+    <!-- 10번 테이블 설계서_V3 -->
     <li>
         <a href="https://github.com/TEAM-PROJECT-ACC/trip-at-five-client/wiki/11.-%ED%85%8C%EC%9D%B4%EB%B8%94-%EC%84%A4%EA%B3%84%EC%84%9C_V2">
-             테이블 설계서_V2
+             테이블 설계서_V3
         </a>
     </li>
     <!-- 11번 25.05.01_화면 목록 정리_v2 -->
