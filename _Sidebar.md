@@ -1,8 +1,10 @@
 # 사이드 바
 
 <ol>
-    <!-- 1번 HOME -->
-    <li><a href="https://github.com/TEAM-PROJECT-ACC/trip-at-five-client/wiki/0.-%EC%86%8C%EA%B0%9C">HOME</a></li> 
+    <!-- 0번 HOME -->
+    <li><a href="https://github.com/TEAM-PROJECT-ACC/trip-at-five-client/wiki/0.-%EC%86%8C%EA%B0%9C">HOME</a></li>     
+    <!-- 1번 소개 -->
+    <li><a href="https://github.com/TEAM-PROJECT-ACC/trip-at-five-client/wiki/0.-%EC%86%8C%EA%B0%9C">소개</a></li> 
     <!-- 2번 유사프로그램 분석 및 주요기능 도출 -->
     <li>
         <a href="https://github.com/TEAM-PROJECT-ACC/trip-at-five-client/wiki/1.-%EC%9C%A0%EC%82%AC%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8-%EB%B6%84%EC%84%9D-%EB%B0%8F-%EC%A3%BC%EC%9A%94%EA%B8%B0%EB%8A%A5-%EB%8F%84%EC%B6%9C">
