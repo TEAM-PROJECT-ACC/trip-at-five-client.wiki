@@ -2,7 +2,7 @@
 
 <ol>
     <!-- 0번 HOME -->
-    <li><a href="https://github.com/TEAM-PROJECT-ACC/trip-at-five-client/wiki/0.-%EC%86%8C%EA%B0%9C">HOME</a></li>     
+    <li><a href="https://github.com/TEAM-PROJECT-ACC/trip-at-five-client/wiki">HOME</a></li>     
     <!-- 1번 소개 -->
     <li><a href="https://github.com/TEAM-PROJECT-ACC/trip-at-five-client/wiki/0.-%EC%86%8C%EA%B0%9C">소개</a></li> 
     <!-- 2번 유사프로그램 분석 및 주요기능 도출 -->
