@@ -9,8 +9,7 @@
     <!-- 3번 유사프로그램 분석 및 주요기능 도출 -->
     <li>
         <a href="https://github.com/TEAM-PROJECT-ACC/trip-at-five-client/wiki/1.
-                -%EC%9C%A0%EC%82%AC%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8-%EB%B6%84%EC%84%9D-%EB%B0%8F-%EC%A3%BC%EC%9A%94%EA%B8%B0%EB%8A%A5-
-                 %EB%8F%84%EC%B6%9C">
+                -%EC%9C%A0%EC%82%AC%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8-%EB%B6%84%EC%84%9D-%EB%B0%8F-%EC%A3%BC%EC%9A%94%EA%B8%B0%EB%8A%A5-%EB%8F%84%EC%B6%9C">
             유사프로그램 분석 및 주요기능 도출
         </a>
     </li>
@@ -58,17 +57,14 @@
     <!-- 10번 프론트엔드 관련 라이브러리 정리한 자료 (4월 26일 수정 -->
     <li>
         <a href="https://github.com/TEAM-PROJECT-ACC/trip-at-five-client/wiki/8.
-                -%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%EA%B4%80%EB%A0%A8-%EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%9F%AC%EB%A6%AC-
-                 %EC%A0%95%EB%A6%AC%ED%95%9C-%EC%9E%90%EB%A3%8C-(4%EC%9B%94-26%EC%9D%BC-%EC%88%98%EC%A0%95)">
+                -%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%EA%B4%80%EB%A0%A8-%EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%9F%AC%EB%A6%AC-%EC%A0%95%EB%A6%AC%ED%95%9C-%EC%9E%90%EB%A3%8C-(4%EC%9B%94-26%EC%9D%BC-%EC%88%98%EC%A0%95)">
             프론트엔드 관련 라이브러리 정리한 자료 (4월 26일 수정)
         </a>
             <ul>
                  <!-- 10.1번 기능정의서를 기반한 라이브러리의 특징과 장점, 단점 조사자료 -->
                 <li>
                     <a href="https://github.com/TEAM-PROJECT-ACC/trip-at-five-client/wiki/8.1.
-                            -%EA%B8%B0%EB%8A%A5%EC%A0%95%EC%9D%98%EC%84%9C%EB%A5%BC-%EA%B8%B0%EB%B0%98%ED%95%9C-
-                             %EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%9F%AC%EB%A6%AC%EC%9D%98-%ED%8A%B9%EC%A7%95%EA%B3%BC-%EC%9E%A5%EC%A0%90,-%EB%8B%A8%EC%A0%90-
-                             %EC%A1%B0%EC%82%AC%EC%9E%90%EB%A3%8C">
+                            -%EA%B8%B0%EB%8A%A5%EC%A0%95%EC%9D%98%EC%84%9C%EB%A5%BC-%EA%B8%B0%EB%B0%98%ED%95%9C-%EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%9F%AC%EB%A6%AC%EC%9D%98-%ED%8A%B9%EC%A7%95%EA%B3%BC-%EC%9E%A5%EC%A0%90,-%EB%8B%A8%EC%A0%90-%EC%A1%B0%EC%82%AC%EC%9E%90%EB%A3%8C">
                         기능정의서를 기반한 라이브러리의 특징과 장점, 단점 조사자료
                     </a>
                 </li>
@@ -91,8 +87,7 @@
     <!-- 13번 React 기반 프론트엔드 개발 환경 (프레임워크) 구축 -->
     <li>
         <a href="https://github.com/TEAM-PROJECT-ACC/trip-at-five-client/wiki/99.
-                -React-%EA%B8%B0%EB%B0%98-%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD-
-                (%ED%94%84%EB%A0%88%EC%9E%84%EC%9B%8C%ED%81%AC)-%EA%B5%AC%EC%B6%95">
+                -React-%EA%B8%B0%EB%B0%98-%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD-(%ED%94%84%EB%A0%88%EC%9E%84%EC%9B%8C%ED%81%AC)-%EA%B5%AC%EC%B6%95">
             React 기반 프론트엔드 개발 환경 (프레임워크) 구축
         </a>
     </li>
