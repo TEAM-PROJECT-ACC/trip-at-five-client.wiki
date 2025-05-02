@@ -69,7 +69,7 @@
     </li>
     <!-- 11번 화면 목록 정리_v2 -->
     <li>
-       <a href="https://github.com/TEAM-PROJECT-ACC/trip-at-five-client/wiki/25.05.01_%ED%99%94%EB%A9%B4-%EB%AA%A9%EB%A1%9D-%EC%A0%95%EB%A6%AC_v2">
+       <a href="https://github.com/TEAM-PROJECT-ACC/trip-at-five-client/wiki/%ED%99%94%EB%A9%B4-%EB%AA%A9%EB%A1%9D-%EC%A0%95%EB%A6%AC_v2">
             화면 목록 정리_v2
        </a>
     </li>
