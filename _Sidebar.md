@@ -41,10 +41,10 @@
             백엔드 코드 컨벤션
         </a>
     </li>
-    <!-- 8번 기능정의서_V6 -->
+    <!-- 8번 기능정의서_V7 -->
     <li>
-        <a href="https://github.com/TEAM-PROJECT-ACC/trip-at-five-client/wiki/7.-%EA%B8%B0%EB%8A%A5%EC%A0%95%EC%9D%98%EC%84%9C_V6">
-            기능정의서_V6
+        <a href="https://github.com/TEAM-PROJECT-ACC/trip-at-five-client/wiki/7.-%EA%B8%B0%EB%8A%A5%EC%A0%95%EC%9D%98%EC%84%9C_V7">
+            기능정의서_V7
         </a>
     </li>
     <!-- 9번 프론트엔드 관련 라이브러리 정리한 자료 (4월 26일 수정 -->
