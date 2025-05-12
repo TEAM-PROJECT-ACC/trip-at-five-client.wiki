@@ -84,5 +84,11 @@
             React 기반 프론트엔드 개발 환경 (프레임워크) 구축
         </a>
     </li>
+        <!-- 14번 Issues, Pull requests, Projects 가이드 -->
+    <li>
+        <a href="https://github.com/TEAM-PROJECT-ACC/trip-at-five-client/wiki/Issues,-Pull-requests,-Projects-%EA%B0%80%EC%9D%B4%EB%93%9C">
+            Issues, Pull requests, Projects 가이드
+        </a>
+    </li>
 
 </ol>
