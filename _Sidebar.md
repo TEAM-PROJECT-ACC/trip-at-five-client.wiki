@@ -100,5 +100,19 @@
             백엔드 프로젝트 구조 문서
         </a>
     </li>
+        <!-- 16번 프론트엔드 관련 라이브러리 정리한 자료 (4월 26일 수정 -->
+    <li>
+        <a href="https://github.com/TEAM-PROJECT-ACC/trip-at-five-client/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C">
+            API 명세서
+        </a>
+            <ul>
+                 <!-- 16.1번 기능정의서를 기반한 라이브러리의 특징과 장점, 단점 조사자료 -->
+                <li>
+                    <a href="https://github.com/TEAM-PROJECT-ACC/trip-at-five-client/wiki/%ED%9A%8C%EC%9B%90-%ED%8C%8C%ED%8A%B8-api-%EB%AA%85%EC%84%B8%EC%84%9C-%EC%9E%91%EC%84%B1-%E2%80%90%EA%B9%80%EA%B7%9C%ED%98%95">
+                        회원 파트 api 명세서 작성 ‐김규형
+                    </a>
+                </li>
+            </ul>
+    </li>
 
 </ol>
