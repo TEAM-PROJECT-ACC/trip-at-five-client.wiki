@@ -112,6 +112,12 @@
                         회원 파트 api 명세서 작성 ‐김규형
                     </a>
                 </li>
+                <!-- 16.2번 숙박 API 명세서 -->
+                <li>
+                    <a href="https://github.com/TEAM-PROJECT-ACC/trip-at-five-client/wiki/%EC%88%99%EB%B0%95-API-%EB%AA%85%EC%84%B8%EC%84%9C">
+                        숙박 API 명세서
+                    </a>
+                </li>
             </ul>
     </li>
 
