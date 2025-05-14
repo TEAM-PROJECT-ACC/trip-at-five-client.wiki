@@ -17,7 +17,8 @@
             Git 협업 가이드 문서
         </a>
         <ul>
-            <li><a href="">Git Commit Message Convention 문서</a></li>
+            <!-- Git Commit Message Convention 문서 -->
+            <li><a href="https://github.com/TEAM-PROJECT-ACC/trip-at-five-client/wiki/Git-Commit-Message-Convention-%EB%AC%B8%EC%84%9C">Git Commit Message Convention 문서</a></li>
         </ul>
     </li>
     <!-- 5번 Coding Convention ‐ Front‐end -->
