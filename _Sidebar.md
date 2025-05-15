@@ -106,8 +106,7 @@
         </li>
           <!-- 15-2번 백엔드 프로젝트 구조 문서 -->
         <li>
-          <a href="https://github.com/TEAM-PROJECT-ACC/trip-at-five-client/wiki/%EB%B0%B1%EC%97%94%EB%93%9C-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8- 
-              %EA%B5%AC%EC%A1%B0-%EB%AC%B8%EC%84%9C">
+          <a href="https://github.com/TEAM-PROJECT-ACC/trip-at-five-client/wiki/%EB%B0%B1%EC%97%94%EB%93%9C-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B5%AC%EC%A1%B0-%EB%AC%B8%EC%84%9C">
               백엔드 프로젝트 구조 문서
           </a>
         </li>
