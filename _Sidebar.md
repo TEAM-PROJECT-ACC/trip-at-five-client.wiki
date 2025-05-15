@@ -95,20 +95,22 @@
         </a>
     </li>
      <!-- 15-1번 프론트엔드 프로젝트 문서 -->
-    <ul>
-      <li>
-        <a href="https://github.com/TEAM-PROJECT-ACC/trip-at-five-client/wiki/%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B5%AC%EC%A1%B0-%EC%84%A4%EA%B3%84-%EC%B4%88%EC%95%88">
-            프론트엔드 프로젝트 구조 문서
-        </a>
-      </li>
-        <!-- 15-2번 백엔드 프로젝트 구조 문서 -->
-      <li>
-        <a href="https://github.com/TEAM-PROJECT-ACC/trip-at-five-client/wiki/%EB%B0%B1%EC%97%94%EB%93%9C-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B5%AC%EC%A1%B0-%EB%AC%B8%EC%84%9C">
-            백엔드 프로젝트 구조 문서
-        </a>
-      </li>
-    </ul>
-    
+   <li>
+      <ul>
+        <li>
+          <a href="https://github.com/TEAM-PROJECT-ACC/trip-at-five-client/wiki/%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B5%AC%EC%A1%B0-%EC%84%A4%EA%B3%84-%EC%B4%88%EC%95%88">
+              프론트엔드 프로젝트 구조 문서
+          </a>
+        </li>
+          <!-- 15-2번 백엔드 프로젝트 구조 문서 -->
+        <li>
+          <a href="https://github.com/TEAM-PROJECT-ACC/trip-at-five-client/wiki/%EB%B0%B1%EC%97%94%EB%93%9C-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8- 
+              %EA%B5%AC%EC%A1%B0-%EB%AC%B8%EC%84%9C">
+              백엔드 프로젝트 구조 문서
+          </a>
+        </li>
+      </ul>
+    </li>
         <!-- 16번 프론트엔드 관련 라이브러리 정리한 자료 (4월 26일 수정 -->
     <li>
         <a href="https://github.com/TEAM-PROJECT-ACC/trip-at-five-client/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C">
