@@ -94,9 +94,11 @@
             Issues, Pull requests, Projects 가이드
         </a>
     </li>
-     <!-- 15-1번 프론트엔드 프로젝트 문서 -->
+     <!-- 15번 프로젝트 구조 문서 -->
    <li>
+      프로젝트 구조 문서
       <ul>
+             <!-- 15-1번 프론트엔드 프로젝트 문서 -->
         <li>
           <a href="https://github.com/TEAM-PROJECT-ACC/trip-at-five-client/wiki/%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B5%AC%EC%A1%B0-%EC%84%A4%EA%B3%84-%EC%B4%88%EC%95%88">
               프론트엔드 프로젝트 구조 문서
