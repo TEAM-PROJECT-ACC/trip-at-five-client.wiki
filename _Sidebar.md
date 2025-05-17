@@ -70,15 +70,23 @@
                 </li>
             </ul>
     </li>
-    <!-- 11번 테이블 설계서_V5 -->
+    <!-- 11번 테테이블 설계서 및 ERD -->
     <li>
-        <a href="https://github.com/TEAM-PROJECT-ACC/trip-at-five-client/wiki/%ED%85%8C%EC%9D%B4%EB%B8%94-%EC%84%A4%EA%B3%84%EC%84%9C_V5">
-           테이블 설계서_V5
-        </a>
+         <a href="https://github.com/TEAM-PROJECT-ACC/trip-at-five-client/wiki/%EC%B5%9C%EC%A2%85-%ED%85%8C%EC%9D%B4%EB%B8%94-%EC%84%A4%EA%B3%84%EC%84%9C-%EB%B0%8F-ERD">
+             테이블 설계서 및 ERD
+         </a>
         <ul>
-            <a href="https://github.com/TEAM-PROJECT-ACC/trip-at-five-client/wiki/11.-%ED%85%8C%EC%9D%B4%EB%B8%94-%EC%84%A4%EA%B3%84%EC%84%9C_V4">
-                테이블 설계서_V4
-            </a>
+            <li>
+                <a href="https://github.com/TEAM-PROJECT-ACC/trip-at-five-client/wiki/%ED%85%8C%EC%9D%B4%EB%B8%94-%EC%84%A4%EA%B3%84%EC%84%9C_V5">
+                    테이블 설계서_V5
+                   </a>
+            </li>
+            <li>
+                <a href="https://github.com/TEAM-PROJECT-ACC/trip-at-five-client/wiki/11.-%ED%85%8C%EC%9D%B4%EB%B8%94-%EC%84%A4%EA%B3%84%EC%84%9C_V4">
+                   테이블 설계서_V4
+                </a>  
+            </li>
+            
         </ul>
     </li>
     <!-- 12번 화면 목록 정리_v2 -->
