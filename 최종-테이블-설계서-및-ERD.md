@@ -240,7 +240,6 @@
 | ROOM_STD_PPL |    NUMBER    | DEFAULT 0, 기준인원     |                                NOT NULL                                 |             |
 | ROOM_MAX_PPL |    NUMBER    | DEFAULT 0, 최대인원     |                                NOT NULL                                 |             |
 | ROOM_CNT     |    NUMBER    | DEFAULT 0, 객실 수      |                                NOT NULL                                 |             |
-| ROOM_DESC    | VARCHAR(255) | 객실설명                |                                NOT NULL                                 |             |
 | ROOM_REG_DT  |     DATE     | DEFAULT SYSDATE, 등록일 |                                NOT NULL                                 |             |
 | ACCOM_NO     |    NUMBER    | 숙박업소번호            | FOREIGN KEY (ACCOM_NO) REFERENCES ACCOMMODATION_TB (ACCOM_SQ), NOT NULL | ROOM_ANO_FK |
 
