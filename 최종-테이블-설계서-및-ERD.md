@@ -284,21 +284,16 @@
 | ROOM_NO        |    NUMBER     | 객실번호                                                  |   FOREIGN KEY (ROOM_NO) REFERENCES ROOM_TB (ROOM_SQ), NOT NULL   |  RES_RNO_FK  |
 | MEM_NO         |    NUMBER     | 회원번호                                                  |   FOREIGN KEY (MEM_NO) REFERENCES MEMBER_TB (MEM_NO), NOT NULL   |  RES_MNO_FK  |
 
-## PAYMENT_TB 결제 테이블 (임시)
+## PAYMENT_TB 결제 테이블
 
-> 추후 변경될 수 있음. 자세한 사항은 Boot Pay API 참조
-
-| 컬럼명     |  데이터타입  | 설명                    |                        제약조건                        |
-| :--------- | :----------: | :---------------------- | :----------------------------------------------------: |
-| PAY_NO     |    NUMBER    | 결제번호                |                      PRIMARY KEY                       |
-| RECEIPT_ID | VARCHAR(255) | 영수증ID                |                        NOT NULL                        |
-| PAY_PRICE  |    NUMBER    | 결제가격                |                        NOT NULL                        |
-| PAY_METHOD | VARCHAR(100) | 결제 수단               |                        NOT NULL                        |
-| PAY_ST     |    NUMBER    | 결제 상태               |                        NOT NULL                        |
-| PAY_DT     |     DATE     | DEFAULT SYSDATE, 결제일 |                        NOT NULL                        |
-| PAY_REQ_DT |     DATE     | 결제 요청 시간          |                        NOT NULL                        |
-| PAY_ST_DT  |     DATE     | 결제 상태 변경시간      |                        NOT NULL                        |
-| RES_CD     | VARCHAR2(10) | 예약코드                | FOREIGN KEY RES_CD REFERENCES RESERVATION_TB, NOT NULL |
+| 컬럼명     |  데이터타입  | 설명                          |                             제약조건                              |
+| :--------- | :----------: | :---------------------------- | :---------------------------------------------------------------: |
+| RECEIPT_ID | VARCHAR(255) | 영수증ID                      |                            PRIMARY KEY                            |
+| PAY_PRICE  |    NUMBER    | 결제가격                      |                             NOT NULL                              |
+| PAY_METHOD | VARCHAR(100) | 결제 수단                     |                             NOT NULL                              |
+| PAY_ST_CK  |    NUMBER    | 결제 상태(결제완료, 결제취소) |                CHECK(PAY_ST_CK IN (1, 0)) NOT NULL                |
+| PAY_DT     |     DATE     | DEFAULT SYSDATE, 결제일       |                             NOT NULL                              |
+| RES_CD     | VARCHAR2(10) | 예약코드                      | FOREIGN KEY (RES_CD) REFERENCES RESERVATION_TB (RES_CD), NOT NULL |
 
 ## MEMBER_EXPERIENCE_TB 회원 경험치 내역 테이블
 
