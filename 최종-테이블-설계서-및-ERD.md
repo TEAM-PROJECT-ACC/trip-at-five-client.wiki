@@ -156,9 +156,9 @@
 
 ```
 - 모텔
-- 호텔·리조트
+- 호텔
+- 리조트
 - 펜션
-- 홈&빌라
 - 캠핑
 - 게하·한옥
 ```
@@ -222,6 +222,7 @@
 | 컬럼명              |   데이터타입   | 설명                                                |                                제약조건                                 |  제약조건명   |
 | :------------------ | :------------: | :-------------------------------------------------- | :---------------------------------------------------------------------: | :-----------: |
 | ACCOM_IMG_SQ        |     NUMBER     | 숙박업소이미지번호, 시퀀스 사용                     |                               PRIMARY KEY                               | ACCIMG_INO_PK |
+| ACCOM_IMG_HASH_CD   | VARCHAR2(255)  | 이미지 파일 해시코드                                |                                NOT NULL                                 |               |
 | ACCOM_IMG_ORG_NAME  | VARCHAR2(500)  | 이미지 원본 이름                                    |                                NOT NULL                                 |               |
 | ACCOM_IMG_PATH_NAME | VARCHAR2(1000) | DEFAULT 'assets/resources/upload/acc/', 이미지 경로 |                                NOT NULL                                 |               |
 | ACCOM_IMG_REG_DT    |      DATE      | DEFAULT SYSDATE, 등록일                             |                                NOT NULL                                 |               |
@@ -251,6 +252,7 @@
 | 컬럼명             |   데이터타입   | 설명                                                |                           제약조건                           | 제약조건명  |
 | :----------------- | :------------: | :-------------------------------------------------- | :----------------------------------------------------------: | :---------: |
 | ROOM_IMG_SQ        |     NUMBER     | 객실이미지번호, 시퀀스 사용                         |                         PRIMARY KEY                          | RIMG_INO_PK |
+| ROOM_IMG_HASH_CD   | VARCHAR2(255)  | 이미지 파일 해시코드                                |                           NOT NULL                           |             |
 | ROOM_IMG_ORG_NAME  | VARCHAR2(500)  | 이미지 원본 이름                                    |                           NOT NULL                           |             |
 | ROOM_IMG_PATH_NAME | VARCHAR2(1000) | DEFAULT 'assets/resources/upload/acc/', 이미지 경로 |                           NOT NULL                           |             |
 | ROOM_IMG_REG_DT    |      DATE      | DEFAULT SYSDATE, 등록일                             |                           NOT NULL                           |             |
@@ -339,6 +341,7 @@
 | 컬럼명            |   데이터타입   | 설명                                                   |                           제약조건                           |  제약조건명   |
 | :---------------- | :------------: | :----------------------------------------------------- | :----------------------------------------------------------: | :-----------: |
 | REV_IMG_SQ        |     NUMBER     | 이용후기 이미지번호, 시퀀스 사용                       |                         PRIMARY KEY                          | REVIMG_INO_PK |
+| REV_IMG_HASH_CD   | VARCHAR2(255)  | 이미지 파일 해시코드                                   |                           NOT NULL                           |               |
 | REV_IMG_ORG_NAME  | VARCHAR2(500)  | 이미지 원본 이름                                       |                           NOT NULL                           |               |
 | REV_IMG_PATH_NAME | VARCHAR2(1000) | DEFAULT 'assets/resources/upload/review/', 이미지 경로 |                           NOT NULL                           |               |
 | REV_IMG_REG_DT    |      DATE      | DEFAULT SYSDATE, 등록일                                |                           NOT NULL                           |               |
