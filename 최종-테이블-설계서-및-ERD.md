@@ -17,7 +17,7 @@
 | :----------- | :-----------: | :----------------------------------------------------- | :---------------------------------------------------------: | ------------ |
 | MEM_SQ       |    NUMBER     | 회원번호, 시퀀스 사용                                  |                         PRIMARY KEY                         | MEM_MNO_PK   |
 | MEM_EMAIL_ID | VARCHAR2(100) | 회원이메일, 필수항목                                   |                      NOT NULL, UNIQUE                       | MEM_EMAIL_UQ |
-| MEM_PWD      | VARCHAR2(30)  | 회원비밀번호                                           |                          NOT NULL                           |              |
+| MEM_PWD      | VARCHAR2(100) | 회원비밀번호                                           |                          NOT NULL                           |              |
 | MEM_NICK     | VARCHAR2(50)  | 자동 생성 로직으로 초기값 설정                         |                      NOT NULL, UNIQUE                       | MEM_NICK_UQ  |
 | CK_MEM_ST    | VARCHAR2(10)  | DEFAULT 'ACTIVE', 활성화-'ACTIVE', 비활성화-'INACTIVE' |    CHECK(CK_MEM_ST IN ('ACTIVE', 'INACTIVE')), NOT NULL     | MEM_STATE_CK |
 | MEM_PHONE    | VARCHAR2(11)  | 회원전화번호                                           |                           UNIQUE                            | MEM_PHONE_UQ |
@@ -29,17 +29,17 @@
 | UPDATED_DT   |     DATE      | 정보수정 날짜                                          |                                                             |              |
 | INACTIVE_DT  |     DATE      | 비활성화 날짜                                          |                                                             |              |
 
-## DAILY_LOG_TB 일지 테이블
+## DIARY_TB 일지 테이블
 
 > [상단으로](#테이블-설계서)
 
-| 컬럼명     |  데이터타입   | 설명                    |                           제약조건                           | 제약조건명 |
-| :--------- | :-----------: | :---------------------- | :----------------------------------------------------------: | :--------: |
-| LOG_SQ     |    NUMBER     | 일지번호, 시퀀스 사용   |                         PRIMARY KEY                          | LOG_LNO_PK |
-| LOG_TITLE  | VARCHAR2(50)  | 일지제목                |                           NOT NULL                           |            |
-| LOG_CONT   | VARCHAR2(255) | 일지내용                |                           NOT NULL                           |            |
-| LOG_REG_DT |     DATE      | DEFAULT SYSDATE, 등록일 |                           NOT NULL                           |            |
-| MEM_NO     |    NUMBER     | 회원번호                | FOREIGN KEY (MEM_NO) REFERENCES MEMBER_TB (MEM_SQ), NOT NULL | LOG_MNO_FK |
+| 컬럼명       |  데이터타입   | 설명                    |                           제약조건                           |   제약조건명    |
+| :----------- | :-----------: | :---------------------- | :----------------------------------------------------------: | :-------------: |
+| DIARY_SQ     |    NUMBER     | 일지번호, 시퀀스 사용   |                         PRIMARY KEY                          |    DAILY_PK     |
+| DIARY_TITLE  | VARCHAR2(50)  | 일지제목                |                           NOT NULL                           |                 |
+| DIARY_CONT   | VARCHAR2(255) | 일지내용                |                           NOT NULL                           |                 |
+| DIARY_REG_DT |     DATE      | DEFAULT SYSDATE, 등록일 |                           NOT NULL                           |                 |
+| MEM_NO       |    NUMBER     | 회원번호                | FOREIGN KEY (MEM_NO) REFERENCES MEMBER_TB (MEM_SQ), NOT NULL | DAILY_MEM_NO_FK |
 
 ## INQUIRY_CATEGORY_TB 문의유형카테고리 테이블
 
@@ -66,14 +66,15 @@
 
 > [상단으로](#테이블-설계서)
 
-| 컬럼명           |  데이터타입  | 설명                                                |                                    제약조건                                    |   제약조건명   |
-| :--------------- | :----------: | :-------------------------------------------------- | :----------------------------------------------------------------------------: | :------------: |
-| CHAT_ROOM_SQ     |    NUMBER    | 채팅방번호, 시퀀스 사용                             |                                  PRIMARY KEY                                   | CROOM_CRNO_PK  |
-| CK_CHAT_ST       | VARCHAR2(10) | DEFAULT ACTIVE, ACTIVE : 활성화, INACTIVE: 비활성화 |             CHECK(CK_CHAT_ST IN ('ACTIVE', 'INACTIVE')), NOT NULL              | CROOM_STATE_CK |
-| CHAT_ROOM_REG_DT |     DATE     | DEFAULT SYSDATE, 등록일                             |                                    NOT NULL                                    |                |
-| MEM_NO           |    NUMBER    | 회원번호                                            |          FOREIGN KEY (MEM_NO) REFERENCES MEMBER_TB (MEM_SQ), NOT NULL          |  CROOM_MNO_FK  |
-| ADMIN_NO         |    NUMBER    | 관리자 번호                                         |        FOREIGN KEY (ADMIN_NO) REFERENCES ADMIN_TB (ADMIN_SQ), NOT NULL         | CROOM_ADNO_FK  |
-| INQ_CTG_CD       |    NUMBER    | 담당문의유형코드                                    | FOREIGN KEY (INQ_CTG_CD) REFERENCES INQUIRY_CATEGORY_TB (INQ_CTG_CD), NOT NULL | CROOM_INQTP_FK |
+| 컬럼명           |  데이터타입   | 설명                                                |                                    제약조건                                    |   제약조건명   |
+| :--------------- | :-----------: | :-------------------------------------------------- | :----------------------------------------------------------------------------: | :------------: |
+| CHAT_ROOM_SQ     |    NUMBER     | 채팅방번호, 시퀀스 사용                             |                                  PRIMARY KEY                                   | CROOM_CRNO_PK  |
+| USER_EMAIL       | VARCHAR2(100) | 사용자 이메일                                       |                                    NOT NULL                                    |                |
+| CK_CHAT_ST       | VARCHAR2(10)  | DEFAULT ACTIVE, ACTIVE : 활성화, INACTIVE: 비활성화 |             CHECK(CK_CHAT_ST IN ('ACTIVE', 'INACTIVE')), NOT NULL              | CROOM_STATE_CK |
+| CHAT_ROOM_REG_DT |     DATE      | DEFAULT SYSDATE, 등록일                             |                                    NOT NULL                                    |                |
+| MEM_NO           |    NUMBER     | 회원번호                                            |          FOREIGN KEY (MEM_NO) REFERENCES MEMBER_TB (MEM_SQ), NOT NULL          |  CROOM_MNO_FK  |
+| ADMIN_NO         |    NUMBER     | 관리자 번호                                         |        FOREIGN KEY (ADMIN_NO) REFERENCES ADMIN_TB (ADMIN_SQ), NOT NULL         | CROOM_ADNO_FK  |
+| INQ_CTG_CD       |    NUMBER     | 담당문의유형코드                                    | FOREIGN KEY (INQ_CTG_CD) REFERENCES INQUIRY_CATEGORY_TB (INQ_CTG_CD), NOT NULL | CROOM_INQTP_FK |
 
 ## CHAT_MESSAGE_TB 채팅 메시지 테이블
 
@@ -414,3 +415,4 @@
 - 객실내흡연
 - 짐보관가능
 ```
+
